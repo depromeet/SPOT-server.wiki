@@ -1,8 +1,7 @@
 ## 🎋 Branch Convention
-> github flow를 부분 수정해서 사용해요.
+> github flow과 Release Tag 기반 배포를 사용해요.
 
 - `main` : prod release
-- `develop` : dev release
 - `feat/{JIRA_TICKET_NUM}` : feature develop 
 
 <br>
